@@ -1,0 +1,31 @@
+{
+  "name": "albadrprint",
+  "version": "1.0.0",
+  "description": "Print shop management desktop application",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "concurrently \"npm run dev:react\" \"wait-on http://localhost:3000 && electron .\"",
+    "dev:react": "cd src/renderer && npm start",
+    "build": "cd src/renderer && npm run build"
+  },
+  "keywords": ["print-shop", "management", "electron", "react"],
+  "author": "AlBadrPrint",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/montserrat": "^5.0.0",
+    "better-sqlite3": "^9.0.0",
+    "chart.js": "^4.4.0",
+    "pdf-lib": "^1.17.1",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.10.0",
+    "svg-to-pdfkit": "^0.1.8"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "electron": "^28.0.0",
+    "wait-on": "^7.2.0"
+  }
+}
